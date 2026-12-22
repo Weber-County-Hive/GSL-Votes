@@ -106,3 +106,7 @@ var GV_SHELF_NAMES = { "100": "Utah House", "200": "Utah Senate" };
   var showTop = function () { top.style.display = window.scrollY > 900 ? "block" : "none"; };
   window.addEventListener("scroll", showTop, { passive: true }); showTop();
 })();
+
+/* Hive footer line: "Page last updated" + "Search every Hive page" + "Browse every page, by shelf".
+   One shared file in the Hive library; added Dec. 21, 2026. */
+(function(){if(document.getElementById('hive-footer-js'))return;var s=document.createElement('script');s.id='hive-footer-js';s.defer=true;s.src='https://weber-county-hive.github.io/-weber-county-hive-index/hive-footer.js';(document.head||document.documentElement).appendChild(s);})();
