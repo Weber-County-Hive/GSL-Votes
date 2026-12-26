@@ -4,15 +4,15 @@
   "bill": "HB 491",
   "title": "Amendments Related to the Great Salt Lake",
   "sponsor": "Schultz",
-  "grade": "F",
+  "grade": "C",
   "gsrc": "Hive",
   "vote": "Yea",
   "tally": "73-0-2; concur 73-0-2",
   "result": "Signed",
-  "meant": "Weakened protections",
-  "why": "Backed the version that cut lake money and added a records exemption.",
+  "meant": "Mixed",
+  "why": "Created the lake commissioner and a required plan, with less one-time money than first proposed and a records exemption.",
   "started": "$40,000,000 for the lake fund",
-  "ended": "$10,000,000; water rights carved out; new GRAMA exemption"
+  "ended": "$10,000,000 one time, plus $2,500,000 a year; may not override water rights; records exemption (in the bill from the start)"
  },
  {
   "year": 2023,
@@ -769,7 +769,7 @@
   "bill": "HB 60",
   "title": "Water Rights Amendments",
   "sponsor": "Shallenberger",
-  "grade": "F",
+  "grade": "D",
   "gsrc": "Hive",
   "vote": "Yea",
   "tally": "54-17-4",
